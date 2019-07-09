@@ -4,6 +4,7 @@
 O tema escolhido foi viagem espacial, nos interessamos pelo tema por causa das possibilidades que ele para a aplicação e exploração dos conhecimentos adquiridos ao longo do curso.
 
 ## Funcionalidades:
+Todas as funcionalidades de movimentação estão descritas na tela do projeto.
 
 Movimentação:
 
