@@ -1,7 +1,7 @@
 # Projeto Prático de computação gráfica:
 
 ## Tema:
-O tema escolhido foi sistema solar, nos interessamos pelo tema por causa das possibilidades que ele da para a aplicação e exploração dos conhecimentos adquiridos ao longo do curso.
+O tema escolhido foi 'sistema solar'. Nos interessamos pelo tema por causa da possibilidade que ele nos dá para aplicar e explorar os conhecimentos adquiridos ao longo do curso, uma vez que é possível aplica quase tudo nele, pela complexidade e quantidade de elementos possíveis de se inserir.
 
 ## Funcionalidades:
 Todas as funcionalidades de movimentação estão descritas na tela do projeto.
@@ -17,15 +17,15 @@ Movimentação:
 -Há também teclas para inclinar a nave 'Q' e 'E' 
 
 Cameras:
-tecla '1'  e 'space'
+teclas '1'  e '2'
 
 ## Desenvolvimento:
 
-Escolhemos o Three.js como **biblioteca** para o projeto, Three.js é implementado em java script e acaba sendo muito prático por ser possível executalo em um navegador, assim podemos usar o navegador como debugger.A biblioteca é bem robusta e apresenta diversas ferramentas que facilitaram em muito a implementação do projeto, porém a documentação é um pouco confusa e fragmentada, então tivemos dificuldades em saber como exatamente certas funções ou objetos funcionavam, mas essas dificuldades foram superadas com ajuda de outros colegas ou por pesquisa em em sites, a comunidade de Three.js costuma ser bem prestativa.
+Escolhemos o Three.js como **biblioteca** para o projeto. O Three.js é implementado em java script e acaba sendo muito prático por ser possível executa-lo em um navegador (podendo o navegador como debugger). A biblioteca é bem robusta e apresenta diversas ferramentas que facilitaram em muito a implementação do projeto. Porém, a documentação é um pouco confusa e fragmentada, então tivemos dificuldades em saber como exatamente certas funções ou objetos funcionavam, mas essas dificuldades foram superadas com ajuda de outros colegas ou por pesquisa em em sites - a comunidade de Three.js costuma ser bem prestativa.
 
-As principais **dificuldades**, foram com a própria documentação do Three.js, mas também tivemos alguma dificuldade de traduzir conhecimentos da parte teórica para a parte prática, como por exemplo a movimentação da câmera.
+As principais **dificuldades** foram em maior parte com a própria documentação do Three.js, mas também tivemos alguma dificuldade de traduzir conhecimentos da parte teórica para a parte prática, como a movimentação da câmera.
 
-Não houve uma **divisão** clara de **tarefas**, o grupo foi se organizando corforme os desafios ou idéias surgiram.
+Não houve uma **divisão** clara de **tarefas**, o grupo foi se organizando conforme os desafios ou idéias surgiram, com todos colaborando com tudo, com o decorrer do projeto.
 
 ## Como executar:
 No Mac, abra o terminal na pasta do projeto e utilize os comandos:
@@ -49,22 +49,22 @@ Abra no navegador o endereço 'http://localhost:8000' para visualizar o projeto.
 
 ## Requisitos básicos:
 
-- **Dois objetos carregados de arquivos**: As naves são carregadas de arquivos encontrados na pasta spaceships.
+- **Dois objetos carregados de arquivos**: As naves (3) são carregadas de arquivos encontrados na pasta `spaceships`.
 
-- **Cinco objetos no total**: 10 Objetos no total
+- **Cinco objetos no total**: 10 Objetos no total (3 naves e 7 astros).
 
-- **Dois movimentos distintos** Naves, planetas e lua tem movimentos distintos.
+- **Dois movimentos distintos**: Todos os 10 objetos (naves e astros) tem movimentos distintos.
 
-- **Uma curva de bézier** Movimentação das naves é uma curva de bézier.
+- **Uma curva de bézier**: Temos 6 curvas no projeto, utilizadas nas naves (cada nave utiliza 2 curvas para se mover).
 
-- **Textura em algum modelo obj**  Naves
+- **Textura em algum modelo obj** : As 3 naves (que vem de arquivos `.obj`) tem textura.
 
-- **Textura em algum objeto simples** Planetas 
+- **Textura em algum objeto simples**: Todos os 7 astros são objetos simples e tem textura. 
 
-- **Shader próprio com cálculo de iluminação phong (em shader próprio)** Feito
+- **Shader próprio com cálculo de iluminação phong (em shader próprio)**: Os shaders (`vertex` e `fragment`) estão em `atmosphereMaterial.js`, na pasta `planetas`. É utilizado em cada um dos astros.
 
-- **Duas posições distintas de câmeras** Posições distintas na tecla space ou tecla 1.
+- **Duas posições distintas de câmeras**: Posições distintas podem ser acessadas com as teclas `1` e `2`.
 
-- **Alguma iteração do usuário (teclado ou mouse)** Movimentações são todas iterações.
+- **Alguma iteração do usuário (teclado ou mouse)**: O usuário pode interagir com o teclado. As movimentações são todas iterações.
 
-- **Um objeto articulado (uso movimento relativo)** Lua translada a terra que translada o sol.
+- **Um objeto articulado (uso movimento relativo)**: A Lua translada a Terra, que translada o Sol.
