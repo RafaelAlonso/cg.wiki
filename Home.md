@@ -67,4 +67,4 @@ Abra no navegador o endereço 'http://localhost:8000' para visualizar o projeto.
 
 - **Alguma iteração do usuário (teclado ou mouse)**: O usuário pode interagir com o teclado. As movimentações são todas iterações.
 
-- **Um objeto articulado (uso movimento relativo)**: A Lua translada a Terra, que translada o Sol.
+- **Um objeto articulado (uso movimento relativo)**: A Lua translada a Terra, que translada o Sol. O movimento de todos os planetas é, também, em relação ao Sol.
