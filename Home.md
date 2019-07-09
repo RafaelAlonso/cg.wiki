@@ -5,7 +5,7 @@ O tema escolhido foi viagem espacial, nos interessamos pelo tema por causa das p
 
 ## Funcionalidades:
 
-##Movimentação
+Movimentação:
 
 -Usamos as teclas 'W''A''S''D' como translação seguindo o que é comum nos jogos. 
 
