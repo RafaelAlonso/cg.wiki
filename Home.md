@@ -49,17 +49,17 @@ Abra no navegador o endereço 'http://localhost:8000' para visualizar o projeto.
 
 ## Requisitos básicos:
 
-- **Dois objetos carregados de arquivos**: Todos os nosso planetas e naves são carregados de arquivos encontrados na pasta planetas e spaceships.
+- **Dois objetos carregados de arquivos**: As naves são carregadas de arquivos encontrados na pasta spaceships.
 
-- **Cinco objetos no total**: 6 astros e 3 naves. 
+- **Cinco objetos no total**: 10 Objetos no total
 
-- **Dois movimentos distintos** Naves, planesta e lua tem movimentos distintos.
+- **Dois movimentos distintos** Naves, planetas e lua tem movimentos distintos.
 
-- **Uma curva de bézier** Movimentação das navez é uma curva de bézier.
+- **Uma curva de bézier** Movimentação das naves é uma curva de bézier.
 
-- **Textura em algum modelo obj**  Planetas tem textura
+- **Textura em algum modelo obj**  Naves
 
-- **Textura em algum objeto simples** Planetas tem textura
+- **Textura em algum objeto simples** Planetas 
 
 - **Shader próprio com cálculo de iluminação phong (em shader próprio)** Feito
 
