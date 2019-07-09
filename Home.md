@@ -1,7 +1,7 @@
 # Projeto Prático de computação gráfica:
 
 ## Tema:
-O tema escolhido foi 'sistema solar'. Nos interessamos pelo tema por causa da possibilidade que ele nos dá para aplicar e explorar os conhecimentos adquiridos ao longo do curso, uma vez que é possível aplica quase tudo nele, pela complexidade e quantidade de elementos possíveis de se inserir.
+O tema escolhido foi 'sistema solar'. Nos interessamos pelo tema pela possibilidade que ele nos dá para aplicar e explorar os conhecimentos adquiridos ao longo do curso, uma vez que é possível aplicar quase tudo nele, pela complexidade e quantidade de elementos possíveis de se inserir.
 
 ## Funcionalidades:
 Todas as funcionalidades de movimentação estão descritas na tela do projeto.
