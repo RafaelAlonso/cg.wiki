@@ -4,6 +4,7 @@
 O tema escolhido foi viagem espacial, nos interessamos pelo tema por causa das possibilidades que ele para a aplicação e exploração dos conhecimentos adquiridos ao longo do curso.
 ## Funcionalidades:
 ##Movimentação
+
 -Usamos as teclas 'W''A''S''D' como translação seguindo o que é comum nos jogos. 
 
 -Comando para rotação, com as setas do teclado. 
